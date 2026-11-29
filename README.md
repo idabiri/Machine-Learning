@@ -35,6 +35,3 @@ Explore the interactive project notebook and model implementations:
 
 ### Author
 - Iyanu Dabiri
-
-## Institution
-Kennesaw State University
